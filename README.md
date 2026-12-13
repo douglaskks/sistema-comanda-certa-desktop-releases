@@ -30,7 +30,7 @@ No app, em **Configurações › Impressoras e balança**:
 
 O app se atualiza sozinho; não é preciso baixar e instalar de novo a cada versão:
 
-- Ao abrir (e a cada 4 horas), o app confere se há uma versão mais nova aqui.
+- Ao abrir (e a cada 1 hora), o app confere se há uma versão mais nova aqui.
 - Se houver, ele **baixa em segundo plano**, sem atrapalhar o atendimento.
 - A versão nova é instalada **quando o app é fechado**, nunca no meio do expediente.
 
