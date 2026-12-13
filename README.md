@@ -51,8 +51,9 @@ Versionamento **MAIOR.MENOR.CORREÇÃO**:
 ### v1.0.0 — primeira versão pública
 
 - Abre o painel do Comanda Certa numa janela própria, sem barra de navegador.
-- **Impressão automática** dos pedidos e comandas, com fila: se a impressora falhar, o pedido
-  não se perde e é impresso de novo.
+- **Impressão automática** dos pedidos e comandas, com fila que não perde cupom: se a impressora
+  estiver desligada ou sem papel, o app tenta de novo sozinho; se continuar falhando, o cupom fica
+  marcado como "Falhou" no painel para mandar de novo. A fila continua guardada mesmo se o computador desligar.
 - **Venda por peso:** lê o peso direto da balança **Urano** ou **Toledo**.
 - **Atualização automática** por este repositório.
 
